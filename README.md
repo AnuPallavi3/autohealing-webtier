@@ -18,7 +18,7 @@ The infrastructure is split into reusable modules:
 
 ---
 
-## 🔧 Variables
+## Variables
 
 Defined in 'variables.tf' and populated via 'terraform.tfvars':
 
@@ -64,12 +64,12 @@ See ['plan-output.txt'](./plan-output.txt) for a mock Terraform plan showing int
 
 ---
 
-## 🧠 Author Notes
+## Author Notes
 
 This project was built by **AnuPallavi**, a Cloud Infrastructure Engineer focused on automation, reliability, and scalable design. It reflects a methodical approach to infrastructure scaffolding, even under constraints.
 
 ---
 
-## 📌 License
+## License
 
 This project is for educational and demonstration purposes only.
